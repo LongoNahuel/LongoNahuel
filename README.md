@@ -6,7 +6,7 @@ Desarrollo analíticas de video en tiempo real: detección de objetos, seguimien
 
 ### Trabajo actual
 
-**Gerente de Ingeniería Pre y Post-Venta · Uniview Technologies (UNV)**<br>
+**Gerente de Ingeniería Pre y Post-Venta**<br>
 Argentina, con soporte a Chile, Uruguay y Paraguay. Diseño proyectos de videovigilancia IP, configuro analíticas de video y acompaño a clientes e integradores.
 
 ### Proyectos
