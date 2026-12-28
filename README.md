@@ -1,37 +1,35 @@
-👤 Sobre Mí
-Soy Técnico en Electrónica y estudiante universitario de Inteligencia Artificial y Ciberseguridad en la Universidad Nacional de Hurlingham (UNAHUR).
+# Nahuel Longo
 
-Mi perfil integra de manera holística la Ingeniería en Pre-Ventas, el diseño de proyectos, el soporte técnico Post-Venta y el desarrollo de software. Mi objetivo es conectar requerimientos de negocio complejos con soluciones tecnológicas robustas, automatizadas y seguras.
+**Desarrollador Python · Visión por computadora e IA aplicada**
 
-🤖 IA & Data: Formación universitaria en algoritmos de Inteligencia Artificial, análisis de datos y aprendizaje automático.
-🛡️ Ciberseguridad: Estudio enfocado en la seguridad defensiva, protección de redes y hardening de infraestructura.
-📐 Pre-Ventas & Proyectos: Relevamiento técnico, arquitectura de soluciones a medida, factibilidad y gestión del ciclo de vida del proyecto.
-🔌 Electrónica & Hardware: Comprensión de la capa física, diagnóstico de circuitos e integración de hardware/software.
-💻 Desarrollo & Linux: Automatización con Python (SDKs), administración de sistemas GNU/Linux (Mint, Ubuntu) y desarrollo web con HTML5, CSS3 y Elementor.
-🎓 Formación Académica
-🏛️ Universidad Nacional de Hurlingham (UNAHUR)
-🤖 Tecnicatura Universitaria en Inteligencia Artificial (En curso)
-🛡️ Licenciatura en Informática — Orientación en Ciberseguridad (En curso)
-🔌 Técnico en Electrónica
-🛠️ Tech Stack & Skills
-🤖 Inteligencia Artificial & 🛡️ Ciberseguridad
-PythonAICybersecurityLinux Security
+Desarrollo analíticas de video en tiempo real: detección de objetos, seguimiento de personas y reconocimiento de gestos. Soy fundador de [AureaIA](https://longonahuel.github.io/AureaIA-website/) y técnico en electrónica, con experiencia en llevar proyectos desde el relevamiento hasta el soporte.
 
-Modelado y algoritmos de IA / Machine Learning.
-Análisis de vulnerabilidades y buenas prácticas de seguridad informática.
-📐 Ingeniería de Proyectos, Pre-Ventas & Post-Ventas
-Ingeniería de Pre-Ventas: Análisis de requerimientos comerciales, evaluación de factibilidad técnica y propuesta de soluciones.
-Diseño de Proyectos: Planificación técnica, arquitectura de la solución e integración de sistemas.
-Soporte Técnico Post-Venta: Diagnóstico avanzado de fallas (Hardware/Software) y fidelización del cliente.
-💻 Desarrollo de Software & Web
-PythonHTML5CSS3ElementorWordPress
+### Trabajo actual
 
-Python SDKs & Scripting: Automatización de procesos, consumo de APIs y desarrollo de soluciones custom.
-Web Development: Maquetación limpia en HTML5/CSS3 y desarrollo web ágil mediante Elementor & WordPress.
-🐧 Sistemas Operativos & Entornos GNU/Linux
-Linux MintUbuntuGNU/LinuxBash
+**Gerente de Ingeniería Pre y Post-Venta · Uniview Technologies (UNV)**<br>
+Argentina, con soporte a Chile, Uruguay y Paraguay. Diseño proyectos de videovigilancia IP, configuro analíticas de video y acompaño a clientes e integradores.
 
-Administración de sistemas operativos Debian/Ubuntu/Linux Mint.
-Creación de scripts en Bash, gestión de tareas en terminal y configuración de entornos.
-📈 Estadísticas de GitHub
-Estadísticas de GitHub de Nahuel LongoLenguajes más usados
+### Proyectos
+
+| Proyecto | Descripción | Tecnologías |
+| :-- | :-- | :-- |
+| [Analíticas de video](https://longonahuel.github.io/AureaIA-website/#historias) | Demos de conteo de personas, intrusión en zonas y detección de celulares, manos y mirada | Python, OpenCV, YOLO, MediaPipe |
+| [Sitio de AureaIA](https://github.com/LongoNahuel/AureaIA-website) | Web con fondo ASCII animado y recorrido 3D | JavaScript, Three.js, HTML, CSS |
+| [Gestión de eCommerce](https://github.com/LongoNahuel/proyecto_UnaHur_Taller_de_programacion_I) | Catálogo, ventas y reportes por consola. Trabajo en equipo para la UNAHUR | Python, JSON, CSV |
+
+### Stack
+
+**Lenguajes:** Python, JavaScript, HTML, CSS, Bash<br>
+**Visión e IA:** OpenCV, YOLO, MediaPipe, NumPy<br>
+**Herramientas:** Flask, Git, Linux
+
+### Formación
+
+Universidad Nacional de Hurlingham (UNAHUR), en curso:
+
+- Licenciatura en Informática, orientación en Ciberseguridad
+- Tecnicatura Universitaria en Inteligencia Artificial
+
+---
+
+[Sitio web](https://longonahuel.github.io/AureaIA-website/) · Buenos Aires, Argentina
