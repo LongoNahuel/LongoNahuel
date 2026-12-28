@@ -51,14 +51,7 @@ Demos procesadas con código propio. Tocá cualquiera para ver el caso completo.
 
 ## Cómo funciona
 
-```mermaid
-flowchart LR
-    A[Cámara IP] --> B[Detección]
-    B --> C[Seguimiento]
-    C --> D{¿Cumple la regla?}
-    D -- Sí --> E[Alerta y evidencia]
-    D -- No --> B
-```
+<img src="assets/como-funciona.svg" width="100%" alt="Cámara IP, detección, seguimiento y reglas. Si hay un evento, alerta con evidencia. Si no, vuelve a la detección.">
 
 ## Proyectos
 
