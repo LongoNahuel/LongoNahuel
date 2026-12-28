@@ -1,4 +1,4 @@
-<a href="https://longonahuel.github.io/AureaIA-website/"><img src="assets/banner.svg" width="100%" alt="Nahuel Longo, desarrollador Python. Visión por computadora e IA aplicada"></a>
+<a href="https://longonahuel.github.io/AureaIA-website/"><img src="assets/header.svg" width="100%" alt="Nahuel Longo, desarrollador Python. Visión por computadora e IA aplicada"></a>
 
 <p align="center">
 <a href="https://longonahuel.github.io/AureaIA-website/"><img alt="Sitio web" src="https://img.shields.io/badge/Sitio_web-AureaIA-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
