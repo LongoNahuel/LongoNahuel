@@ -32,11 +32,11 @@ Y esto es una sola de sus neuronas, la que reconoce el 7. Cada sinapsis le da m�
 
 | Qué hace | Cómo se escribe |
 | :-- | :-- |
-| Cada neurona suma lo que recibe y decide si responde | $a = \max(0,\ Wx + b)$ |
+| Cada neurona suma lo que recibe y decide si responde | $a = \max(0, Wx + b)$ |
 | La red convierte esas respuestas en probabilidades | $p_k = \dfrac{e^{z_k}}{\sum_j e^{z_j}}$ |
 | Mide cuánto se equivocó | $L = -\ln p_y$ |
 | Calcula hacia dónde corregir | $\dfrac{\partial L}{\partial z_k} = p_k - y_k$ |
-| Ajusta sus 5.378 pesos y vuelve a empezar | $\theta \leftarrow \theta - \eta\,\dfrac{\hat m}{\sqrt{\hat v} + \varepsilon}$ |
+| Ajusta sus 5.378 pesos y vuelve a empezar | $\theta \leftarrow \theta - \eta \dfrac{\hat m}{\sqrt{\hat v} + \varepsilon}$ |
 
 ### En uso
 
