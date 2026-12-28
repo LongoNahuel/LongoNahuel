@@ -72,25 +72,31 @@ flowchart LR
 
 **Visión e inteligencia artificial**
 
+<p>
 <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
 <img alt="OpenCV" src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white">
 <img alt="YOLO" src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white">
 <img alt="MediaPipe" src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge&logo=mediapipe&logoColor=white">
 <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+</p>
 
 **Web y backend**
 
+<p>
 <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black">
 <img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white">
 <img alt="HTML5" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
 <img alt="CSS" src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white">
 <img alt="Flask" src="https://img.shields.io/badge/Flask-3B7A8C?style=for-the-badge&logo=flask&logoColor=white">
+</p>
 
 **Entorno**
 
+<p>
 <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
 <img alt="Bash" src="https://img.shields.io/badge/Bash-3A7D1E?style=for-the-badge&logo=gnubash&logoColor=white">
 <img alt="Git" src="https://img.shields.io/badge/Git-D63F1F?style=for-the-badge&logo=git&logoColor=white">
+</p>
 
 ## Experiencia
 
