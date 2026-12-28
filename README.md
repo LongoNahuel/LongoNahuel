@@ -1,4 +1,4 @@
-<a href="https://longonahuel.github.io/AureaIA-website/"><img src="assets/header.svg" width="100%" alt="Nahuel Longo, desarrollador Python. Visión por computadora e IA aplicada"></a>
+<a href="https://longonahuel.github.io/AureaIA-website/"><img src="assets/header.webp" width="100%" alt="Nahuel Longo, desarrollador Python. Visión por computadora e IA aplicada. Panel de monitoreo con conteo de personas, intrusión y permanencia"></a>
 
 <p align="center">
 <a href="https://longonahuel.github.io/AureaIA-website/"><img alt="Sitio web" src="https://img.shields.io/badge/Sitio_web-AureaIA-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
@@ -47,7 +47,7 @@ Demos procesadas con código propio. Tocá cualquiera para ver el caso completo.
 </tr>
 </table>
 
-<sub>Los videos de la primera fila son de <a href="https://github.com/intel-iot-devkit/sample-videos">Intel IoT DevKit</a>, CC BY 4.0, con detección y seguimiento agregados.</sub>
+<sub>Los videos del encabezado y de la primera fila son de <a href="https://github.com/intel-iot-devkit/sample-videos">Intel IoT DevKit</a>, CC BY 4.0, con detección y seguimiento agregados.</sub>
 
 ## Cómo funciona
 
